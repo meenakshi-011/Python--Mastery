@@ -1,323 +1,200 @@
+# 🐍 Python Mastery – Beginner to Advanced
 
-# 🐍 Python: Beginner to Advanced
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Learning](https://img.shields.io/badge/Status-In%20Progress-orange)
+![Level](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-success)
+![GitHub](https://img.shields.io/badge/Platform-GitHub-black?logo=github)
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)
-![Level](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-green)
+Welcome to **Python Mastery**, a structured learning repository covering Python programming from beginner to advanced level.
 
-## 📖 About This Repository
+This repository documents my daily learning journey, practical coding exercises, problem-solving approaches, and Python mini-projects.
 
-This repository is dedicated to learning Python programming
-from absolute beginner to advanced level.
+The goal is to build strong Python fundamentals and develop professional programming skills through consistent practice.
 
-It covers Python fundamentals, core programming concepts,
-object-oriented programming, advanced Python features,
-problem-solving, and professional programming practices.
+---
 
-The purpose is to develop strong Python programming skills
-through theoretical understanding, practical coding,
-exercises, and real-world mini projects.
+## 👩‍💻 About Me
+
+**Meenakshi Patel**
+
+- Computer Science Engineering Graduate
+- Learning Python from Beginner to Advanced
+- Interested in Software Development and Problem Solving
+- Practicing coding and maintaining daily GitHub progress
+
+🔗 [GitHub Profile](https://github.com/meenakshi-011)
+
+---
 
 ## 🎯 Learning Objectives
 
-- Master Python fundamentals.
-- Understand Python data structures.
-- Develop problem-solving skills.
-- Learn functional programming.
-- Master Object-Oriented Programming.
-- Understand advanced Python concepts.
-- Work with files, modules, and packages.
-- Learn concurrency and asynchronous programming.
-- Understand memory management.
-- Write clean, reusable, and efficient Python code.
+- Understand Python fundamentals and syntax.
+- Master Python data structures.
+- Develop logical and problem-solving skills.
+- Understand object-oriented programming.
+- Learn intermediate and advanced Python concepts.
+- Write clean, reusable, and maintainable code.
 - Build practical Python projects.
 
-# 📚 Complete Python Roadmap
+---
 
-## 🟢 Level 1: Python Fundamentals
+## 📚 Complete Python Learning Roadmap
 
-- [ ] Introduction to Python
-- [ ] Python Installation and Setup
-- [ ] Python Syntax and Indentation
-- [ ] Variables
-- [ ] Data Types
-- [ ] Type Casting
-- [ ] Input and Output
-- [ ] Comments and Docstrings
-- [ ] Operators
-- [ ] Conditional Statements
-- [ ] Match-Case Statements
-- [ ] Loops
-- [ ] Break, Continue and Pass
-- [ ] Nested Loops
+### 🟢 Level 1: Python Fundamentals
 
-## 🟡 Level 2: Python Data Structures
+- Introduction to Python
+- Features and applications of Python
+- Installing Python and setting up VS Code
+- First Python program
+- Python syntax and indentation
+- Variables and constants
+- Data types
+- Type checking and type conversion
+- Input and output
+- Comments
+- Operators
+- Conditional statements
+- Match-case statements
+- Loops (for and while)
+- Break, continue, and pass
 
-- [ ] Strings
-- [ ] String Methods
-- [ ] String Formatting
-- [ ] Lists
-- [ ] List Methods
-- [ ] List Slicing
-- [ ] Tuples
-- [ ] Sets
-- [ ] Set Operations
-- [ ] Dictionaries
-- [ ] Dictionary Methods
-- [ ] Nested Data Structures
-- [ ] Unpacking
-- [ ] List Comprehensions
-- [ ] Dictionary Comprehensions
-- [ ] Set Comprehensions
+### 🟡 Level 2: Python Data Structures
 
-## 🟠 Level 3: Intermediate Python
+- Strings and string methods
+- String formatting
+- Lists and list methods
+- Tuples
+- Sets and set operations
+- Dictionaries and dictionary methods
+- Nested data structures
+- List, dictionary, and set comprehensions
+- Unpacking
 
-### Functions
-- [ ] Defining and Calling Functions
-- [ ] Parameters and Arguments
-- [ ] Return Statements
-- [ ] Default Arguments
-- [ ] Keyword Arguments
-- [ ] *args and **kwargs
-- [ ] Scope and LEGB Rule
-- [ ] Lambda Functions
-- [ ] Recursion
-- [ ] Higher-Order Functions
-- [ ] Closures
+### 🟠 Level 3: Intermediate Python
 
-### Modules and Packages
-- [ ] Built-in Modules
-- [ ] Custom Modules
-- [ ] Import Statements
-- [ ] Creating Packages
-- [ ] pip
-- [ ] Virtual Environments
-- [ ] requirements.txt
+**Functions**
+- Defining and calling functions
+- Parameters and arguments
+- Return statements
+- Default arguments
+- Keyword arguments
+- *args and **kwargs
+- Scope and LEGB rule
+- Lambda functions
+- Recursion
+- Higher-order functions
+- Closures
 
-### File and Exception Handling
-- [ ] Reading and Writing Files
-- [ ] File Modes
-- [ ] JSON Files
-- [ ] CSV Files
-- [ ] Binary Files
-- [ ] Pickle
-- [ ] try and except
-- [ ] else and finally
-- [ ] Custom Exceptions
-- [ ] Raising Exceptions
+**Modules and Packages**
+- Built-in modules
+- Creating custom modules
+- Packages
+- Import statements
+- pip
+- Virtual environments
 
-### Object-Oriented Programming
-- [ ] Classes and Objects
-- [ ] Constructors
-- [ ] Instance and Class Variables
-- [ ] Instance, Class and Static Methods
-- [ ] Encapsulation
-- [ ] Inheritance
-- [ ] Polymorphism
-- [ ] Abstraction
-- [ ] Abstract Classes
-- [ ] Multiple Inheritance
-- [ ] Method Overriding
-- [ ] Magic Methods
-- [ ] Composition
-- [ ] Dataclasses
+**File Handling**
+- Reading and writing files
+- File modes
+- Working with text and CSV files
+- Working with JSON files
+- Context managers
 
-## 🔴 Level 4: Advanced Python
+**Exception Handling**
+- try and except
+- else and finally
+- Raising exceptions
+- Custom exceptions
 
-### Advanced Functions
-- [ ] First-Class Functions
-- [ ] Higher-Order Functions
-- [ ] Closures
-- [ ] Function Composition
-- [ ] Advanced Argument Unpacking
+**Object-Oriented Programming**
+- Classes and objects
+- Constructors
+- Instance, class, and static methods
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+- Method overriding
+- Method resolution order
+- Magic methods
+- Composition
 
-### Iterators and Generators
-- [ ] Iterables and Iterators
-- [ ] iter() and next()
-- [ ] Custom Iterators
-- [ ] Generator Functions
-- [ ] yield
-- [ ] Generator Expressions
-- [ ] Lazy Evaluation
+### 🔴 Level 4: Advanced Python
 
-### Decorators
-- [ ] Understanding Decorators
-- [ ] Custom Decorators
-- [ ] Decorators with Arguments
-- [ ] Multiple Decorators
-- [ ] functools.wraps
+- Advanced functions
+- Iterators and iterables
+- Generators and yield
+- Decorators
+- Advanced OOP concepts
+- Properties and descriptors
+- Operator overloading
+- Context managers
+- Functional programming
+- Map, filter, and reduce
+- Shallow copy and deep copy
+- Memory management
+- Garbage collection
+- Advanced comprehensions
+- Type hints
 
-### Advanced OOP
-- [ ] Method Resolution Order
-- [ ] Multiple Inheritance
-- [ ] Operator Overloading
-- [ ] Descriptors
-- [ ] Properties
-- [ ] Slots
-- [ ] Metaclasses
-- [ ] SOLID Principles
-- [ ] Composition vs Inheritance
+### 🔵 Level 5: Professional Python
 
-### Context Managers
-- [ ] with Statement
-- [ ] __enter__ and __exit__
-- [ ] Custom Context Managers
-- [ ] contextlib
+- Python standard library
+- Regular expressions
+- Working with dates and time
+- Collections module
+- Multithreading
+- Multiprocessing
+- Global Interpreter Lock (GIL)
+- Synchronization
+- Asynchronous programming
+- async and await
+- asyncio
+- Debugging
+- Logging
+- Unit testing
+- pytest
+- Code organization
+- Clean code principles
+- Design patterns
+- Performance optimization
+- Writing maintainable Python applications
 
-### Functional Programming
-- [ ] Pure Functions
-- [ ] Immutability
-- [ ] map()
-- [ ] filter()
-- [ ] reduce()
-- [ ] itertools
-- [ ] functools
+---
 
-## 🔵 Level 5: Professional Python
+## 💻 Python Practice Problems
 
-### Standard Library
-- [ ] collections
-- [ ] itertools
-- [ ] functools
-- [ ] os
-- [ ] sys
-- [ ] pathlib
-- [ ] datetime
-- [ ] re
-- [ ] logging
-- [ ] argparse
-- [ ] subprocess
-- [ ] shutil
-- [ ] enum
-- [ ] uuid
+Regular practice will include:
 
-### Multithreading and Multiprocessing
-- [ ] Concurrency vs Parallelism
-- [ ] Threads and Processes
-- [ ] threading Module
-- [ ] multiprocessing Module
-- [ ] Global Interpreter Lock
-- [ ] Locks and Semaphores
-- [ ] Thread Pools
-- [ ] Process Pools
-- [ ] Race Conditions
-- [ ] Deadlocks
+- Number-based problems
+- String manipulation
+- List and dictionary problems
+- Pattern printing
+- Searching and sorting
+- Recursion problems
+- Mathematical problems
+- Logical and analytical problems
 
-### Asynchronous Programming
-- [ ] Synchronous vs Asynchronous
-- [ ] async and await
-- [ ] Coroutines
-- [ ] Event Loop
-- [ ] asyncio
-- [ ] Async Tasks
-- [ ] Async Iterators
-- [ ] Async Generators
-- [ ] Async Context Managers
-
-### Memory Management
-- [ ] Python Memory Model
-- [ ] Object References
-- [ ] Object Identity
-- [ ] Reference Counting
-- [ ] Garbage Collection
-- [ ] Shallow Copy
-- [ ] Deep Copy
-- [ ] Memory Profiling
-- [ ] Memory Optimization
-
-### Type Hints and Professional Coding
-- [ ] Type Annotations
-- [ ] Optional and Union Types
-- [ ] Generics
-- [ ] TypedDict
-- [ ] Protocol
-- [ ] Clean Code
-- [ ] Code Formatting
-- [ ] Linting
-- [ ] Project Structure
-- [ ] Environment Management
-
-### Testing and Debugging
-- [ ] Debugging with pdb
-- [ ] unittest
-- [ ] pytest
-- [ ] Fixtures
-- [ ] Mocking
-- [ ] Assertions
-- [ ] Code Coverage
-- [ ] Logging
-
-### Design Patterns
-- [ ] Singleton
-- [ ] Factory
-- [ ] Strategy
-- [ ] Observer
-- [ ] Adapter
-- [ ] Repository Pattern
-- [ ] Dependency Injection
-- [ ] SOLID Principles
-
-### Performance Optimization
-- [ ] Big O Notation
-- [ ] Time and Space Complexity
-- [ ] Profiling
-- [ ] timeit
-- [ ] cProfile
-- [ ] Caching
-- [ ] lru_cache
-- [ ] Benchmarking
-
-## 💻 Python Practice
-
-- [ ] Number-Based Problems
-- [ ] String-Based Problems
-- [ ] List-Based Problems
-- [ ] Dictionary Problems
-- [ ] Pattern Programming
-- [ ] Searching Algorithms
-- [ ] Sorting Algorithms
-- [ ] Recursion Problems
-- [ ] Logical Programming Challenges
+---
 
 ## 🚀 Python Mini Projects
 
-- [ ] Calculator
-- [ ] Number Guessing Game
-- [ ] Student Profile Generator
-- [ ] Student Management System
-- [ ] Password Generator
-- [ ] Contact Book
-- [ ] Expense Tracker
-- [ ] Library Management System
-- [ ] File Organizer
-- [ ] Quiz Application
-- [ ] Weather CLI Application
-- [ ] Task Management System
+Projects will be developed progressively as concepts are completed.
 
-## 📅 Daily Learning Progress
-
-| Day | Topic | Status |
+| Beginner Projects | Intermediate Projects | Advanced Projects |
 |---|---|---|
-| Day 01 | Python Introduction and Fundamentals | In Progress |
-| Day 02 | Operators and Conditional Statements | Pending |
-| Day 03 | Loops | Pending |
-| Day 04 | Strings | Pending |
-| Day 05 | Lists | Pending |
+| Calculator | Student Management System | Expense Tracker |
+| Number Guessing Game | Contact Book | File Organizer |
+| Student Profile Generator | Library Management System | Task Management System |
+| Simple Quiz | Password Generator | Weather CLI |
+| Shopping Bill Calculator | Bank Account System | Advanced CLI Application |
 
-## 🛠️ Tools and Technologies
-
-- Python
-- VS Code
-- Jupyter Notebook
-- Git
-- GitHub
-- pip
-- pytest
+---
 
 ## 📂 Repository Structure
 
 ```text
-Python-From-Beginner-To-Advanced/
+Python-Mastery/
 │
 ├── 01-Python-Introduction/
 ├── 02-Variables-and-Data-Types/
@@ -331,7 +208,7 @@ Python-From-Beginner-To-Advanced/
 ├── 10-Dictionaries/
 ├── 11-Functions/
 ├── 12-Lambda-and-Recursion/
-├── 13-List-Comprehensions/
+├── 13-Comprehensions/
 ├── 14-Modules-and-Packages/
 ├── 15-File-Handling/
 ├── 16-Exception-Handling/
@@ -346,32 +223,148 @@ Python-From-Beginner-To-Advanced/
 └── README.md
 ```
 
-## 📈 Learning Approach
+---
 
-1. Understand every concept.
-2. Write code independently.
-3. Solve practice questions.
-4. Build mini projects.
-5. Document concepts and examples.
-6. Commit meaningful progress to GitHub.
+## ⚙️ How to Clone This Repository
 
-## 🎯 Final Goal
+Follow these steps to download this repository to your local computer and start learning Python.
 
-To develop strong Python programming skills
-from beginner to advanced level and become
-confident in writing clean, efficient,
-reusable and professional Python code.
+### Step 1: Install Prerequisites
+
+Make sure you have installed:
+
+- [Python](https://www.python.org/downloads/)
+- [Git](https://git-scm.com/downloads)
+- [Visual Studio Code](https://code.visualstudio.com/)
+
+### Step 2: Clone the Repository
+
+Open your terminal, Git Bash, or VS Code terminal and run:
+
+```bash
+git clone https://github.com/meenakshi-011/Python--Mastery.git
+```
+
+### Step 3: Navigate to the Project Folder
+
+```bash
+cd Python--Mastery
+```
+
+### Step 4: Open the Project in VS Code
+
+```bash
+code .
+```
+
+### Step 5: Check Python Installation
+
+```bash
+python --version
+```
+
+For Windows, you can also use:
+
+```bash
+py --version
+```
+
+### Step 6: Run a Python File
+
+```bash
+python filename.py
+```
+
+Replace `filename.py` with the actual Python file name.
+
+Now you are ready to start learning and practicing Python!
 
 ---
 
-## 👩‍💻 Author
+## 🔄 Git Commands for Daily Progress
+
+Use these commands to save your learning progress to GitHub.
+
+```bash
+# Check file changes
+git status
+
+# Add all changes
+git add .
+
+# Commit your progress
+git commit -m "Day 01: Python fundamentals"
+
+# Push changes to GitHub
+git push
+```
+
+To get the latest changes from GitHub:
+
+```bash
+git pull
+```
+
+**Note:** You need write access to push directly to this repository. If you are an external contributor, fork the repository and push changes to your own fork.
+
+---
+
+## 📅 Learning Progress Tracker
+
+| Day | Topics | Status |
+|---|---|---|
+| Day 01 | Python Introduction and Fundamentals | 🔄 In Progress |
+| Day 02 | Variables and Data Types | ⏳ Pending |
+| Day 03 | Operators | ⏳ Pending |
+| Day 04 | Conditional Statements | ⏳ Pending |
+| Day 05 | Loops | ⏳ Pending |
+| Day 06 | Strings | ⏳ Pending |
+| Day 07 | Lists | ⏳ Pending |
+
+*This tracker will be updated as the learning journey progresses.*
+
+---
+
+## 🛠️ Tools and Technologies
+
+- Python 3
+- Visual Studio Code
+- Jupyter Notebook
+- Git
+- GitHub
+- pip
+- pytest
+
+---
+
+## 📌 Learning Approach
+
+1. Learn one concept at a time.
+2. Understand the theory and syntax.
+3. Write code with practical examples.
+4. Solve related practice problems.
+5. Build mini-projects.
+6. Commit meaningful progress to GitHub.
+7. Revise previously learned concepts.
+
+---
+
+## 🌟 Final Goal
+
+The objective of this repository is to create a complete Python learning resource that takes a learner from basic programming concepts to advanced and professional Python development.
+
+**Learn → Practice → Build → Improve → Repeat**
+
+---
+
+## 🤝 Connect With Me
 
 **Meenakshi Patel**
 
-Computer Science | Python Developer in Progress
+- GitHub: [@meenakshi-011](https://github.com/meenakshi-011)
 
-GitHub: https://github.com/meenakshi-011
+If you find this repository useful, consider giving it a ⭐!
 
 ---
 
-⭐ Learning consistently. Coding daily. Building practical skills.
+*Consistency is more important than speed. Keep learning and keep building!* 🐍
