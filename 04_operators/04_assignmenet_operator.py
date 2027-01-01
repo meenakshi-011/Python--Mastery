@@ -21,7 +21,7 @@ balance -= withdrawl
 
 print("updated balance :", balance)
 
-#Shoppint cart 
+#Shopping cart 
 
 price = int(input("Enter the price of the product :"))
 quantity = int(input("Enter the quantity of the product :"))
@@ -31,4 +31,5 @@ total = price
 total *= quantity 
 
 print("Total shooping amount :", total)
+
 
