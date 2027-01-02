@@ -47,3 +47,17 @@ elif vots >= 0 and vots <= 100 :
     print("Low Consumption")
 else :
     print("inavlid unit")
+
+#Traffice signal 
+
+signal =str(input("Enter the signal color")).lower()
+
+if signal == "red":
+    print("Stop")
+elif signal == "green":
+    print("GO")
+elif signal == "yellow":
+    print("Wait")
+else:
+    print("invalid Signal")
+
